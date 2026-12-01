@@ -1,3 +1,10 @@
+## [0.32.7](https://github.com/Belphemur/night-routine/compare/v0.32.6...v0.32.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update module modernc.org/sqlite to v1.64.0 ([#448](https://github.com/Belphemur/night-routine/issues/448)) ([190311f](https://github.com/Belphemur/night-routine/commit/190311f245a3517ff83a350b9021e77769168a4b))
+
 ## [0.32.6](https://github.com/Belphemur/night-routine/compare/v0.32.5...v0.32.6) (2026-11-25)
 
 
