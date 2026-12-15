@@ -1,3 +1,10 @@
+## [0.32.9](https://github.com/Belphemur/night-routine/compare/v0.32.8...v0.32.9) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.319.0 ([#457](https://github.com/Belphemur/night-routine/issues/457)) ([f74d21e](https://github.com/Belphemur/night-routine/commit/f74d21e6df1ce2277ea65fa7237c14dc826d9c43))
+
 ## [0.32.8](https://github.com/Belphemur/night-routine/compare/v0.32.7...v0.32.8) (2026-12-11)
 
 
