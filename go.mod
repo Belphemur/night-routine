@@ -3,7 +3,7 @@ module github.com/belphemur/night-routine
 go 1.27
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/knadh/koanf/parsers/toml/v2 v2.2.2
