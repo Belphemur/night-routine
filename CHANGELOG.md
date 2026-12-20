@@ -1,3 +1,9 @@
+## [0.32.10](https://github.com/Belphemur/night-routine/compare/v0.32.9...v0.32.10) (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** update module github.com/go-viper/mapstructure/v2 to v2.6.0 ([#461](https://github.com/Belphemur/night-routine/issues/461)) ([b71ff98](https://github.com/Belphemur/night-routine/commit/b71ff9871cb5e710dab28dc171bc66cfb51927ee))
+
 ## [0.32.9](https://github.com/Belphemur/night-routine/compare/v0.32.8...v0.32.9) (2026-12-15)
 
 
