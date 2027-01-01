@@ -1,3 +1,9 @@
+## [0.32.11](https://github.com/Belphemur/night-routine/compare/v0.32.10...v0.32.11) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update module github.com/rs/zerolog to v1.36.0 ([#463](https://github.com/Belphemur/night-routine/issues/463)) ([e1ed348](https://github.com/Belphemur/night-routine/commit/e1ed348d663434a23dbf8f43e2222b6024e45f6c))
+
 ## [0.32.10](https://github.com/Belphemur/night-routine/compare/v0.32.9...v0.32.10) (2026-12-20)
 
 ### Bug Fixes
